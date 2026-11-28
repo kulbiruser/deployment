@@ -22,6 +22,3 @@ jobs:
 
       - name: Make Next Build
         run: npm run build
-
-      - name: Final Message
-        run: echo "All steps completed successfully!"
