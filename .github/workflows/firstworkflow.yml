@@ -4,9 +4,16 @@ jobs:
   first-job:
     runs-on: ubuntu-latest
     steps:
-      - name: Hello Git Hub Action
-        run: echo "This is the first workflow in github action"
-      
-      - name: By Git Hub Action
-        run: echo "okay by git hub action"
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Install Dependencies
+        run: npm install
+
+      - name: Make Next Build
+        run: npm run build
+
 
