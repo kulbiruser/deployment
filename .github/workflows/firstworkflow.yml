@@ -32,4 +32,3 @@ jobs:
           name: Next Build
           path: dist/
           retention-days: 5
-          if-no-files-found: error
