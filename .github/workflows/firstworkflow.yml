@@ -32,3 +32,4 @@ jobs:
           name: Next Build
           path: my-testproject/.next/
           retention-days: 5
+          include-hidden-files: true
