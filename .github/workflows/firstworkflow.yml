@@ -32,4 +32,4 @@ jobs:
           name: Next Build
           path: my-testproject/kulbir/
           retention-days: 5
-          # include-hidden-files: true
+          include-hidden-files: true
