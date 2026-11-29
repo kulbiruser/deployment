@@ -30,4 +30,5 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: my-build-artifact
-          path: dist/
+          path: my-testproject/.next/
+          if-no-files-found: error
