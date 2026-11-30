@@ -34,7 +34,7 @@ jobs:
           retention-days: 5
           include-hidden-files: true
 
-      - name: Create Artifact
+      - name: Create Artifact Two
         uses: actions/upload-artifact@v7
         with:
           name: Next Build
