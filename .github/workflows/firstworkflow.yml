@@ -25,6 +25,11 @@ jobs:
 
       - name: Make Next Build
         run: npm run build
+
+      - name: Prepare Artifact Two
+        run: |
+          mkdir -p src/app/dist
+          cp -R .next/. src/app/dist/
       
       - name: Create Artifact
         uses: actions/upload-artifact@v7
