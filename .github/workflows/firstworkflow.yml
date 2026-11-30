@@ -26,7 +26,7 @@ jobs:
       - name: Make Next Build
         run: npm run build
       
-      - name: Create Artifact
+      - name: Create Artifacts
         uses: actions/upload-artifact@v7
         with:
           name: Next Build
