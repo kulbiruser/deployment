@@ -30,6 +30,6 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: Next Build
-          path: my-testproject/src/app/dist
+          path: my-testproject/.next/
           retention-days: 5
-          # include-hidden-files: true
+          include-hidden-files: true
