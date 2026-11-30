@@ -37,7 +37,7 @@ jobs:
       - name: Create Artifact Two
         uses: actions/upload-artifact@v7
         with:
-          name: Next Build
+          name: Next Build Two
           path: my-testproject/src/app/dist
           retention-days: 5
           include-hidden-files: true
