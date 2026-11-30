@@ -31,18 +31,18 @@ jobs:
           mkdir -p src/app/dist
           cp -R .next/. src/app/dist/
       
-      # - name: Create Artifact
-      #   uses: actions/upload-artifact@v7
-      #   with:
-      #     name: Next Build
-      #     path: my-testproject/.next/
-      #     retention-days: 5
-      #     include-hidden-files: true
+      - name: Create Artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: Next Build
+          path: my-testproject/.next/
+          retention-days: 5
+          include-hidden-files: true
 
-      # - name: Create Artifact Two
-      #   uses: actions/upload-artifact@v7
-      #   with:
-      #     name: Next Build Two
-      #     path: my-testproject/src/app/dist
-      #     retention-days: 5
-      #     include-hidden-files: true
+      - name: Create Artifact Two
+        uses: actions/upload-artifact@v7
+        with:
+          name: Next Build Two
+          path: my-testproject/src/app/dist
+          retention-days: 5
+          include-hidden-files: true
