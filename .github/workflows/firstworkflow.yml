@@ -1,5 +1,5 @@
 name: Deploy app on s3 bucket
-# on: push
+on: push
 on: workflow_dispatch
 jobs:
   deploy:
