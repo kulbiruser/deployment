@@ -1,6 +1,6 @@
 name: Deploy app on s3 bucket
 on: push
-on: workflow_dispatch
+# on: workflow_dispatch
 jobs:
   deploy:
     runs-on: ubuntu-latest
